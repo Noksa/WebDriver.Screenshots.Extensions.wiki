@@ -1,11 +1,14 @@
 #### How to use
 To take a screenshot, simply call the new extension method for the webdriver:<br/>
-`driver.TakeScreenshot(IScreenshotStrategy strategy)`<br/><br/>
+`driver.TakeScreenshot(IScreenshotStrategy strategy)` - returns an array of bytes.<br/><br/>
 Strategies are how the screenshot will be processed.
 
 To process the screenshot, decorators are used.<br/>
 [Here](https://github.com/Noksa/WebDriver.Screenshots.Extensions/wiki/Decorators) you can see the existing default decorators.
-
+<br/><br/>
+For example, to take a screenshot of the entire page:<br/>
+`var bytesArr = driver.TakeScreenshot(new VerticalCombineDecorator(new ScreenshotMaker()));`<br/>
+<br/>
 Key points:
 * When using the VerticalCombine decorator, it should be the first in the line.
 * The last strategy should always be ScreenshotMaker - this strategy creates a screenshot. The others only change it.
