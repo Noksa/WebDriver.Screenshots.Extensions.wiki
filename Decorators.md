@@ -23,3 +23,12 @@ Examples can be found [here](https://github.com/Noksa/WebDriver.Screenshots.Exte
 `OnlyElementDecorator`<br/>
 * Used to take a screenshot of the specified element only.
 * It has an obligatory tuning method `SetElement(IWebElement element)`, which is responsible for set the element, screenshot of which you want to do.
+
+Example:<br/>
+```
+var ele = _driver.FindElement(By.Id("hrId"));
+var screenMaker = new ScreenshotMaker();
+var onlyEleDecorator = new OnlyElementDecorator(screenMaker);
+onlyEleDecorator.SetElement(ele);
+var arr = _driver.TakeScreenshot(onlyEleDecorator);
+```
