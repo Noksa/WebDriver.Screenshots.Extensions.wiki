@@ -6,7 +6,8 @@
 `var bytesArr = driver.TakeScreenshot(new VerticalCombineDecorator(new ScreenshotMaker()));`
 * It has one tuning method `SetWaitAfterScrolling(TimeSpan timespan)` that is responsible for waiting after scrolling before taking a screenshot. 
 This method is used if the elements are updated after scrolling or the information is slowly loading after scrolling.
-<br/>Example of usage with tuning method: 
+
+Example of usage with tuning method: 
 ```
 var scMaker = new ScreenshotMaker();
 var vcd = new VerticalCombineDecorator(scMaker);
@@ -16,7 +17,8 @@ var screenArrBytes = _driver.TakeScreenshot(vcd);
 ***
 `CutterDecorator`<br/>
 * Used to cut something on the screenshot. Most often it is an element.
-* It has an obligatory tuning method `SetCuttingStrategy(ICuttingStrategy strategy)`, which is responsible for setting the [cut strategy](https://github.com/Noksa/WebDriver.Screenshots.Extensions/wiki/Cut-strategies) that will be used to cutting the screenshot.<br/>
+* It has an obligatory tuning method `SetCuttingStrategy(ICuttingStrategy strategy)`, which is responsible for setting the [cut strategy](https://github.com/Noksa/WebDriver.Screenshots.Extensions/wiki/Cut-strategies) that will be used to cutting the screenshot.
+
 Examples can be found [here](https://github.com/Noksa/WebDriver.Screenshots.Extensions/wiki/Cut-strategies).
 
 ***
