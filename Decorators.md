@@ -16,7 +16,8 @@ var screenArrBytes = _driver.TakeScreenshot(vcd);
 ***
 `CutterDecorator`<br/>
 * Used to cut something on the screenshot. Most often it is an element.
-* It has an obligatory tuning method `SetCuttingStrategy(ICuttingStrategy strategy)`, which is responsible for setting the [cut strategy](https://github.com/Noksa/WebDriver.Screenshots.Extensions/wiki/Cut-strategies) that will be used to cutting the screenshot.
+* It has an obligatory tuning method `SetCuttingStrategy(ICuttingStrategy strategy)`, which is responsible for setting the [cut strategy](https://github.com/Noksa/WebDriver.Screenshots.Extensions/wiki/Cut-strategies) that will be used to cutting the screenshot.<br/>
+Examples can be found [here](https://github.com/Noksa/WebDriver.Screenshots.Extensions/wiki/Cut-strategies).
 
 ***
 `OnlyElementDecorator`<br/>
