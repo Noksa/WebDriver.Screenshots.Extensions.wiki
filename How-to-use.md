@@ -10,7 +10,7 @@ For example, to take a screenshot of the entire page:<br/>
 `var bytesArr = driver.TakeScreenshot(new VerticalCombineDecorator(new ScreenshotMaker()));`<br/>
 <br/>
 You can combine decorators as you like.
-For example - to make a screenshot of the entire page with cutting the footer.<br/>Code example:<br/>
+For example - to make a screenshot of the entire page with cutting the footer:<br/>
 ```
 var scMaker = new ScreenshotMaker();
 var cutFooterDecorator = new CutterDecorator(scMaker);
