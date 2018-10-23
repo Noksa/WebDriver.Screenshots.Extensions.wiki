@@ -2,7 +2,7 @@
 ***
 `VerticalCombineDecorator`<br/>
 * Used to create a screenshot of the entire page, not just the visible area.
-<br/>Example of classic use:
+<br/>Example of classic use:<br/>
 `var bytesArr = driver.TakeScreenshot(new VerticalCombineDecorator(new ScreenshotMaker()));`
 * It has one tuning method `SetWaitAfterScrolling(TimeSpan timespan)` that is responsible for waiting after scrolling before taking a screenshot. 
 This method is used if the elements are updated after scrolling or the information is slowly loading after scrolling.
