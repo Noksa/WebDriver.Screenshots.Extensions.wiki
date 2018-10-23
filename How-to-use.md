@@ -1,0 +1,12 @@
+#### How to use
+To take a screenshot, simply call the new extension method for the webdriver:<br/>
+`driver.TakeScreenshot(IScrenshotStrategy strategy)`<br/><br/>
+Strategies are how the screenshot will be processed.
+
+To process the screenshot, decorators are used.
+
+Key points:
+* When using the VerticalCombine decorator, it should be the first in the line.
+* The last strategy should always be SkrensoMaker - this strategy creates a screenshot. The others only change it.
+<br/><br/>
+You can create your custom decorators or your core strategy for taking a screenshot.
