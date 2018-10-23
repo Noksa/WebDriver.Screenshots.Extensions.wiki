@@ -11,7 +11,6 @@ var cuttingStrategy = new CutElementHeightOnEntireWidthThenCombine(elementToCut)
 var scMaker = new ScreenshotMaker();
 var cutFooterDecorator = new CutterDecorator(scMaker);
 cutFooterDecorator.SetCuttingStrategy(cuttingStrategy);
-var vcd = new VerticalCombineDecorator(cutFooterDecorator);
-var screenArrBytes = _driver.TakeScreenshot(vcd);
+var screenArrBytes = _driver.TakeScreenshot(cutFooterDecorator);
 
 ```
