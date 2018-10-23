@@ -8,6 +8,6 @@ To process the screenshot, decorators are used.<br/>
 
 Key points:
 * When using the VerticalCombine decorator, it should be the first in the line.
-* The last strategy should always be SkrensoMaker - this strategy creates a screenshot. The others only change it.
+* The last strategy should always be ScreenshotMaker - this strategy creates a screenshot. The others only change it.
 <br/><br/>
 You can create your custom decorators or your core strategy for taking a screenshot.
