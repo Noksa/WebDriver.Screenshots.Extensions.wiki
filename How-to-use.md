@@ -14,7 +14,7 @@ For example - to make a screenshot of the entire page with cutting the footer:<b
 ```
 var scMaker = new ScreenshotMaker();
 var cutFooterDecorator = new CutterDecorator(scMaker);
-cutFooterDecorator.SetCuttingStrategy(new CutElementInHeightThenCombine(_driver.FindElement(By.Id("footer"))));
+cutFooterDecorator.SetCuttingStrategy(new CutElementHeightOnEntireWidthThenCombine(_driver.FindElement(By.Id("footer"))));
 var vcd = new VerticalCombineDecorator(cutFooterDecorator);
 var screenArrBytes = _driver.TakeScreenshot(vcd);
 
