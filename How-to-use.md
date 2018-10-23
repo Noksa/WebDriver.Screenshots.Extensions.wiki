@@ -1,7 +1,7 @@
 #### How to use
 To take a screenshot, simply call the new extension method for the webdriver:<br/>
 `driver.TakeScreenshot(IScreenshotStrategy strategy)` - returns an array of bytes.<br/><br/>
-Strategies are how the screenshot will be processed.
+Strategy are how the screenshot will be processed.
 
 To process the screenshot, decorators are used.<br/>
 [Here](https://github.com/Noksa/WebDriver.Screenshots.Extensions/wiki/Decorators) you can see the existing default decorators.
