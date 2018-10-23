@@ -9,6 +9,9 @@ To process the screenshot, decorators are used.<br/>
 For example, to take a screenshot of the entire page:<br/>
 `var bytesArr = driver.TakeScreenshot(new VerticalCombineDecorator(new ScreenshotMaker()));`<br/>
 <br/>
+You can combine decorators as you like.
+For example - to make a screenshot of the entire page with cutting the footer.<br/>
+
 Key points:
 * When using the VerticalCombine decorator, it should be the first in the line.
 * The last strategy should always be ScreenshotMaker - this strategy creates a screenshot. The others only change it.
