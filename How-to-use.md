@@ -1,6 +1,6 @@
 #### How to use
 To take a screenshot, simply call the new extension method for the webdriver:<br/>
-`driver.TakeScreenshot(IScrenshotStrategy strategy)`<br/><br/>
+`driver.TakeScreenshot(IScreenshotStrategy strategy)`<br/><br/>
 Strategies are how the screenshot will be processed.
 
 To process the screenshot, decorators are used.<br/>
