@@ -28,7 +28,7 @@ Examples can be found [here](https://github.com/Noksa/WebDriver.Screenshots.Exte
 
 Example:<br/>
 ```
-var ele = _driver.FindElement(By.Id("hrId"));
+var by= By.Id("hrId");
 var screenMaker = new ScreenshotMaker();
 var onlyEleDecorator = new OnlyElementDecorator(screenMaker);
 onlyEleDecorator.SetElement(ele);
