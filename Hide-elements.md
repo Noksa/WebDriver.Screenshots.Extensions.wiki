@@ -1,5 +1,5 @@
 #### How to hide elements at the screenshot
-By default, this is possible when using built it core stategy ScreenshotMaker. <br/>
+This is possible only when using built it core stategy ScreenshotMaker.<br/>
 Just call method `SetElementsToHide(IEnumerable<By> Bys)`
 * Sets which elements will be hidden from the DOM before taking the screenshot.
 * Elements will be hidden if they are in the viewport.
