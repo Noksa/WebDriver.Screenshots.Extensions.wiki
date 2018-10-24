@@ -23,3 +23,13 @@ Images example:
 * [While taking screenshot](https://github.com/Noksa/WebDriver.Screenshots.Extensions/blob/master/WDSETests/Examples/SetElementsToHide/screentaking.png)
 * [After screenshot](https://github.com/Noksa/WebDriver.Screenshots.Extensions/blob/master/WDSETests/Examples/SetElementsToHide/after.PNG)
 ***
+Method `RemoveScrollBarsWhileShooting()`
+* While taking a screenshot, the scrollbars will be hidden.
+* After taking the screenshot, the scrollbars will be visible again.
+
+Code example:
+```
+var scmkr = new ScreenshotMaker();
+scmkr.RemoveScrollBarsWhileShooting();
+var arr = Driver.TakeScreenshot(scmkr);
+```
