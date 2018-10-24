@@ -8,7 +8,7 @@ This class has additional settings, through which it is possible to set addition
 * Elements will be hidden if they are in the viewport.
 * After taking the screenshot, the hidden elements will become visible again.
 * Bys - collection, how to find the elements that need to be hidden from the DOM until screenshot was taken.
-* Be careful, if any of the Bys finds more than one element, only the first one will be hidden.
+* Be careful, if any of the Bys finds more than one element, they all will be hidden.
 
 Code example:
 ```
