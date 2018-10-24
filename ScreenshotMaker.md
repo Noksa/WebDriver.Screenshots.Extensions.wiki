@@ -18,6 +18,7 @@ var arr = Driver.TakeScreenshot(screenMaker);
 ```
 
 Images example:
-* Before screenshot
-* While taking screenshot
-* After screenshot
+* [Before screenshot](https://github.com/Noksa/WebDriver.Screenshots.Extensions/blob/master/WDSETests/Examples/SetElementsToHide/before.PNG)
+* [While taking screenshot](https://github.com/Noksa/WebDriver.Screenshots.Extensions/blob/master/WDSETests/Examples/SetElementsToHide/screentaking.png)
+* [After screenshot](https://github.com/Noksa/WebDriver.Screenshots.Extensions/blob/master/WDSETests/Examples/SetElementsToHide/after.PNG)
+***
