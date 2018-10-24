@@ -33,3 +33,8 @@ var scmkr = new ScreenshotMaker();
 scmkr.RemoveScrollBarsWhileShooting();
 var arr = Driver.TakeScreenshot(scmkr);
 ```
+Images example:
+* [Before screenshot](https://github.com/Noksa/WebDriver.Screenshots.Extensions/blob/master/WDSETests/Examples/RemoveScrollBarsWhileShooting/ScrollsBeforeScreen.PNG)
+* [While taking screenshot](https://github.com/Noksa/WebDriver.Screenshots.Extensions/blob/master/WDSETests/Examples/RemoveScrollBarsWhileShooting/ScrollsAfterScreen.png)
+* [After screenshot](https://github.com/Noksa/WebDriver.Screenshots.Extensions/blob/master/WDSETests/Examples/RemoveScrollBarsWhileShooting/ScrollsBeforeScreen.PNG)
+***
