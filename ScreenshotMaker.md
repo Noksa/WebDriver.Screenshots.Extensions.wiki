@@ -1,4 +1,18 @@
 #### ScreenshotMaker
 This is the default core strategy that directly take a screenshot.
 
-This class has additional settings, if that must be performed before or immediately after taking the screenshot.
+This class has additional settings, through which it is possible to set additional behavior before or after taking a screenshot:
+***
+ Method `SetElementsToHide(IEnumerable<By> Bys)`<br>
+* Sets which elements will be hidden from the DOM before taking the screenshot.
+* Elements will be hidden if they are in the viewport.
+* After taking the screenshot, the hidden elements will become visible again.
+* Bys - collection, how to find the elements that need to be hidden from the DOM until screenshot was taken.
+
+Example of usage:
+```
+var screenMaker = new ScreenshotMaker();
+var by = By.Id("hrId");
+screenMaker.SetElementsToHide(new[] { by });
+var arr = Driver.TakeScreenshot(screenMaker);
+```
