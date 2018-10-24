@@ -1,5 +1,5 @@
 #### How to hide scrollbars at the screenshot
-By default, this is possible when using built it core stategy ScreenshotMaker. <br/>
+This is possible only when using built it core stategy ScreenshotMaker.<br/>
 Just call method `RemoveScrollBarsWhileShooting()`
 * While taking a screenshot, the scrollbars will be hidden.
 * After taking the screenshot, the scrollbars will be visible again.
