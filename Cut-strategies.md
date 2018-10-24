@@ -6,8 +6,8 @@
 
 Example:
 ```
-var elementToCut = _driver.FindElement(By.Id("footer"));
-var cuttingStrategy = new CutElementHeightOnEntireWidthThenCombine(elementToCut);
+var by = By.Id("footer");
+var cuttingStrategy = new CutElementHeightOnEntireWidthThenCombine(by);
 var scMaker = new ScreenshotMaker();
 var cutFooterDecorator = new CutterDecorator(scMaker);
 cutFooterDecorator.SetCuttingStrategy(cuttingStrategy);
