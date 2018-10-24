@@ -9,10 +9,15 @@ This class has additional settings, through which it is possible to set addition
 * After taking the screenshot, the hidden elements will become visible again.
 * Bys - collection, how to find the elements that need to be hidden from the DOM until screenshot was taken.
 
-Example of usage:
+Code example:
 ```
 var screenMaker = new ScreenshotMaker();
 var by = By.Id("hrId");
 screenMaker.SetElementsToHide(new[] { by });
 var arr = Driver.TakeScreenshot(screenMaker);
 ```
+
+Images example:
+* Before screenshot
+* While taking screenshot
+* After screenshot
